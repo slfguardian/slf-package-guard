@@ -1,0 +1,11 @@
+package-guard:
+  stage: test
+  image: node:22
+  variables:
+    SLF_GUARDIAN_API_KEY: $SLF_GUARDIAN_API_KEY
+  script:
+    - npx -y slf-package-guard@1 check --base "origin/$CI_MERGE_REQUEST_TARGET_BRANCH_NAME"
+    - npx -y slf-package-guard@1 check --base "origin/$CI_MERGE_REQUEST_TARGET_BRANCH_NAME" --format json --output package-guard.json
+  artifacts:
+    when: always
+    paths: [package-guard.json]

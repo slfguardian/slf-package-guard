@@ -1,0 +1,10 @@
+image: node:22
+pipelines:
+  pull-requests:
+    "**":
+      - step:
+          name: SLF Guardian Package Guard
+          script:
+            - npx -y slf-package-guard@1 check --base origin/$BITBUCKET_PR_DESTINATION_BRANCH --format sarif --output package-guard.sarif
+          artifacts:
+            - package-guard.sarif

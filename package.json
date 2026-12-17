@@ -1,0 +1,39 @@
+{
+  "name": "slf-package-guard",
+  "version": "1.0.1",
+  "description": "SLF Guardian Package Guard CLI: supply-chain check for npm and PyPI dependencies in any CI system (GitLab, Bitbucket, Jenkins, CircleCI, pre-commit).",
+  "license": "MIT",
+  "author": "SLF Guardian",
+  "bin": {
+    "slf-package-guard": "bin/slf-package-guard.js"
+  },
+  "files": [
+    "bin/",
+    "lib/"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "supply-chain",
+    "security",
+    "npm",
+    "pypi",
+    "sbom",
+    "sarif",
+    "ci",
+    "package-guard",
+    "dependency-check"
+  ],
+  "homepage": "https://slfguardian.com/package-guard",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/slfguardian/slf-package-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/slfguardian/slf-package-guard/issues"
+  }
+}

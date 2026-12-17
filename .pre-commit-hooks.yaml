@@ -1,0 +1,7 @@
+- id: slf-package-guard
+  name: SLF Guardian Package Guard
+  description: Check newly added or changed npm/PyPI dependencies before commit.
+  entry: slf-package-guard check --base HEAD
+  language: node
+  pass_filenames: false
+  always_run: true

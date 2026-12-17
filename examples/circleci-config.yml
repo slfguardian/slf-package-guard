@@ -1,0 +1,11 @@
+version: 2.1
+jobs:
+  package-guard:
+    docker:
+      - image: cimg/node:22.11
+    steps:
+      - checkout
+      - run: npx -y slf-package-guard@1 check --base origin/main
+workflows:
+  security:
+    jobs: [package-guard]

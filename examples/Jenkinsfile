@@ -1,0 +1,11 @@
+pipeline {
+  agent { docker { image 'node:22' } }
+  environment { SLF_GUARDIAN_API_KEY = credentials('slf-guardian-api-key') }
+  stages {
+    stage('Package Guard') {
+      steps {
+        sh 'npx -y slf-package-guard@1 check --base origin/main'
+      }
+    }
+  }
+}
