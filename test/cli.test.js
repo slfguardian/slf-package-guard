@@ -299,7 +299,7 @@ test("LIVE=1 optional smoke test against the real API (<= 20 live checks)", { sk
   const kr = await fetch("https://slfguardian.com/v1/keys", { method: "POST" });
   assert.equal(kr.ok, true, "could not create a free key");
   const kj = await kr.json();
-  const key = kj.key || (kj.data && kj.data.key);
+  const key = kj.api_key || kj.key || (kj.data && kj.data.key);
   assert.ok(key, "no key in /v1/keys response");
   const dir = mkTmp({ "package.json": JSON.stringify({ dependencies: { "left-pad": "1.3.0" } }) });
   const r = await runCli(["check", "--api-url", "https://slfguardian.com"], { cwd: dir, env: { SLF_GUARDIAN_API_KEY: key } });
