@@ -97,7 +97,7 @@ Free: 500 checks/month. Starter: $9/month = 2,000 checks. Team: $19/month = 10,0
 
 - Product page and plans: https://slfguardian.com/package-guard
 - Starter subscription: https://buy.polar.sh/polar_cl_HrAM4nYxKI1GIO4cCxioS6yPQVaPfHAQ2UNGB4P5xaC
-- Team: order by e-mail at team@slfguardian.com (card checkout opens soon)
+- Team subscription: https://buy.polar.sh/polar_cl_nvGicOsZUjkHvuWJ5ZRe5IHUa8XXsosIMmpL713ZAEc
 
 ## Privacy
 
