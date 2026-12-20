@@ -1,3 +1,5 @@
+Main project: https://github.com/slfguardian/package-guard
+
 # slf-package-guard — CLI for every CI system
 
 Supply-chain check for **npm** and **PyPI** dependencies that works on GitLab, Bitbucket, Jenkins, CircleCI and pre-commit — not only GitHub. It calls the SLF Guardian Package Guard API (`POST https://slfguardian.com/v1/package`); no code of yours is sent, only package names and versions.
